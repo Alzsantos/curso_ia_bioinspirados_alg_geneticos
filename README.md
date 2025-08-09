@@ -1,0 +1,2 @@
+# curso_ia_bioinspirados_alg_geneticos
+Curso Algoritmos de Inteligência Artificial Bioinspirados
